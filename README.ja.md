@@ -2,6 +2,8 @@
 
 ブラウザで動く、実寸のシマエナガ（_Aegithalos caudatus japonicus_）。羽を 1 枚ずつ、すべてコードから組み立てている。冬の北海道の林で、枝に逆さにぶら下がり、カエデの樹液のつららに空中で口をつけ、仲間と鳴き交わしながら木から木へ移り、寒くなると枝に並んで「だんご」になる。形・絵・音のファイルは無く、ページを開いたときにその場で作る。
 
+**すぐに遊べる: [zokko-dev.github.io/zokko-shimaenaga-3d](https://zokko-dev.github.io/zokko-shimaenaga-3d/?lang=ja)**（約 0.3 MB）
+
 [Zokko Sparrow 3D](https://github.com/zokko-dev/zokko-sparrow-3d)（スズメ）をもとに作った。[English](README.md)
 
 ![枝に止まるシマエナガ](docs/images/hero.jpg)
@@ -28,7 +30,9 @@
 
 ## 動かす
 
-WebGL 2 が使えるブラウザと、Node.js 22.12 以降が必要。
+WebGL 2 が使えるブラウザで [zokko-dev.github.io/zokko-shimaenaga-3d](https://zokko-dev.github.io/zokko-shimaenaga-3d/?lang=ja) を開く。6 羽の群れが自分で動き始める。「冒頭の一連を再生」で、見どころを順に見られる。
+
+手元で動かすには、Node.js 22.12 以降が必要。
 
 ```sh
 git clone https://github.com/zokko-dev/zokko-shimaenaga-3d.git
@@ -36,8 +40,6 @@ cd zokko-shimaenaga-3d
 npm install
 npm run dev        # http://localhost:5232/?lang=ja
 ```
-
-開くと、6 羽の群れが自分で動き始める。「冒頭の一連を再生」で、見どころを順に見られる。
 
 | キー                  |                                                                |
 | --------------------- | -------------------------------------------------------------- |

@@ -2,6 +2,8 @@
 
 A life-size Shima-enaga (_Aegithalos caudatus japonicus_), the white-headed long-tailed tit of Hokkaido, for the browser. It is built feather by feather from code. In a winter wood it hangs upside down from twigs, hovers at an icicle of maple sap, calls to its flock as they move from tree to tree, and in the cold they press together in a row. There are no model, image or sound files: everything is made when the page opens.
 
+**Play with it now: [zokko-dev.github.io/zokko-shimaenaga-3d](https://zokko-dev.github.io/zokko-shimaenaga-3d/)** (about 0.3 MB)
+
 Based on [Zokko Sparrow 3D](https://github.com/zokko-dev/zokko-sparrow-3d). [日本語](README.ja.md)
 
 ![A Shima-enaga on a twig](docs/images/hero.jpg)
@@ -28,7 +30,9 @@ Based on [Zokko Sparrow 3D](https://github.com/zokko-dev/zokko-sparrow-3d). [日
 
 ## Run it
 
-You need a browser with WebGL 2, and Node.js 22.12 or later.
+Open [zokko-dev.github.io/zokko-shimaenaga-3d](https://zokko-dev.github.io/zokko-shimaenaga-3d/) in a browser with WebGL 2. Six birds start living on their own. **Play the opening scene** shows the highlights in order.
+
+To run it on your own machine you need Node.js 22.12 or later.
 
 ```sh
 git clone https://github.com/zokko-dev/zokko-shimaenaga-3d.git
@@ -36,8 +40,6 @@ cd zokko-shimaenaga-3d
 npm install
 npm run dev        # http://localhost:5232/
 ```
-
-Six birds start living on their own. **Play the opening scene** shows the highlights in order.
 
 | Key               |                                                                  |
 | ----------------- | ---------------------------------------------------------------- |
