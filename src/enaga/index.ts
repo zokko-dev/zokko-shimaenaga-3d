@@ -1,0 +1,8 @@
+export { Enaga, type EnagaOptions } from './Enaga.ts'
+export { EnagaFlock, type FlockMode } from './EnagaFlock.ts'
+export { ACTION_NAMES, ACTIONS, type ActionName } from './EnagaActions.ts'
+export { PLUMAGE, QUALITY, type Plumage, type PlumageName, type Quality } from './EnagaConfig.ts'
+export { EnagaMuscles } from './EnagaMuscles.ts'
+export { synthesize, type Call } from './EnagaVoice.ts'
+export { flatWorld, type EnagaEvent, type EnagaWorld, type Obstacle, type Perch, type Prey, type Zone } from './EnagaWorld.ts'
+export type { StateName } from './EnagaAnimation.ts'

@@ -1,0 +1,10 @@
+.DS_Store
+node_modules
+dist/
+
+# Written by tools/. The GLB is meant for Releases
+/release/
+/tools/out/
+
+# Working notes and reports stay on the author's machine
+/docs/*.html
